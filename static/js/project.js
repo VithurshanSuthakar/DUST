@@ -1,34 +1,71 @@
-// Coordinates in the published 2200 × 1461 montage, excluding its white gutters.
+// Coordinates in the published 2200 Ã— 1461 montage, excluding its white gutters.
 const sessions = '01-16 01-21 01-25 02-21 03-16 03-26 03-31 04-22 05-03 05-10 05-31 06-03 06-05 06-19 06-20 07-19 07-20 07-21 08-04 08-04 08-05 08-05'.split(' ');
-const strip = document.querySelector('.strip');
-const controls = document.querySelector('.controls');
-const mobile = matchMedia('(max-width:720px)');
-let start = 0;
-function render(){
-  const count = mobile.matches ? 2 : 4;
-  const indices = Array.from({length:count}, (_,i)=>(start+i)%sessions.length);
-  strip.replaceChildren(...indices.map(i=>{
-    const frame = document.createElement('div');
-    frame.className = 'tile';
-    const image = new Image();
-    image.alt = 'Annotated star field from session '+(i+1);
-    image.src = 'static/images/annotations.png';
-    image.style.left = -(17+368*(i%6))/315*100+'%';
-    image.style.top = -(42+360*Math.floor(i/6))/315*100+'%';
-    const label = document.createElement('span');
-    label.textContent = String.fromCharCode(97+i)+' · '+sessions[i];
-    frame.append(image,label);
-    return frame;
-  }));
-  controls.querySelector('output').textContent = (start+1)+' / 22';
-}
-controls.hidden=false;
-controls.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
-  start=(start+(i?1:-1)*(mobile.matches?2:4)+sessions.length)%sessions.length;
-  render();
+const times = '21:27:05 22:48:31 21:44:17 08:18:14 06:16:30 07:40:14 16:20:14 05:37:14 21:03:14 07:46:15 10:56:14 00:11:58 03:27:14 00:51:14 00:52:05 03:33:54 01:02:14 00:05:14 21:05:42 21:08:16 02:06:41 23:36:14'.split(' ');
+const names = sessions.map((date,i)=>{
+  const [month,day] = date.split('-');
+  return day+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug'][month-1]+'  /  '+times[i];
 });
-mobile.addEventListener('change',render);
-render();
+const views = [...document.querySelectorAll('.view')];
+const switches = [...document.querySelectorAll('.switch button')];
+const sheet = document.querySelector('.contact-sheet');
+let target = 0;
+function crop(i){
+  const image = new Image();
+  image.alt = '';
+  image.src = 'static/images/annotations.png';
+  image.style.left = -(17+368*(i%6))/315*100+'%';
+  image.style.top = -(42+360*Math.floor(i/6))/315*100+'%';
+  return image;
+}
+function activate(side){
+  target=side;
+  switches.forEach((button,j)=>button.setAttribute('aria-pressed',String(j===target)));
+  views.forEach((view,j)=>view.classList.toggle('chosen',j===side));
+  [...sheet.children].forEach((button,i)=>{
+    const indices=views.map(view=>view.querySelector('select').selectedIndex);
+    const badge=indices.map((n,j)=>n===i?'AB'[j]:'').join('');
+    button.dataset.badge=badge;
+    button.setAttribute('aria-pressed',String(indices[side]===i));
+  });
+}
+function show(side,i){
+  const view=views[side];
+  view.querySelector('select').selectedIndex=i;
+  const tile=view.querySelector('.tile');
+  tile.replaceChildren(crop(i));
+  tile.setAttribute('aria-pressed','false');
+  tile.setAttribute('aria-label','Magnify observation '+'AB'[side]+', '+names[i]);
+  activate(side);
+}
+views.forEach((view,side)=>{
+  const select=view.querySelector('select');
+  names.forEach((name,i)=>select.add(new Option(name,i)));
+  select.onchange=()=>show(side,select.selectedIndex);
+  const tile=view.querySelector('.tile');
+  function center(e){
+    const box=tile.getBoundingClientRect();
+    const x=e.clientX-box.left, y=e.clientY-box.top;
+    const img=tile.firstElementChild;
+    tile.style.setProperty('--origin',(x-img.offsetLeft)+'px '+(y-img.offsetTop)+'px');
+  }
+  tile.onclick=e=>{
+    activate(side);
+    if(e.detail) center(e); else { const img=tile.firstElementChild; tile.style.setProperty('--origin',(tile.clientWidth/2-img.offsetLeft)+'px '+(tile.clientHeight/2-img.offsetTop)+'px'); }
+    tile.setAttribute('aria-pressed',String(tile.getAttribute('aria-pressed')!=='true'));
+  };
+  tile.onpointermove=e=>{if(e.pointerType==='mouse')center(e)};
+});
+names.forEach((name,i)=>{
+  const button=document.createElement('button');
+  button.title=name;
+  button.setAttribute('aria-label',name);
+  button.append(crop(i));
+  button.onclick=()=>show(target,i);
+  sheet.append(button);
+});
+switches.forEach((button,j)=>button.onclick=()=>activate(j));
+show(1,10);
+show(0,0);
 document.addEventListener('click',e=>{
   if(!e.target.closest('.authors')) document.querySelectorAll('.authors details').forEach(d=>d.open=false);
 });
@@ -48,4 +85,83 @@ document.querySelectorAll('[data-copy]').forEach(button=>{
     }
     setTimeout(()=>button.textContent='Copy',2000);
   };
+});
+
+const teaser = document.querySelector('#dust-demo');
+const aperture = document.querySelector('.aperture');
+const screenDialog = document.querySelector('#screen');
+const motion = document.querySelector('#motion');
+teaser.controls = false;
+function syncMotion(){
+  motion.textContent = teaser.paused ? 'â–¶' : 'â…¡';
+  motion.setAttribute('aria-label', teaser.paused ? 'Play preview' : 'Pause preview');
+}
+teaser.addEventListener('play', syncMotion);
+teaser.addEventListener('pause', syncMotion);
+motion.onclick = () => teaser.paused ? teaser.play().catch(syncMotion) : teaser.pause();
+function openFilm(){
+  document.querySelector('#player').append(teaser);
+  screenDialog.showModal();
+  teaser.controls = true;
+  teaser.play().catch(syncMotion);
+}
+document.querySelector('#watch').onclick = openFilm;
+aperture.onclick = openFilm;
+document.querySelector('#close-film').onclick = () => screenDialog.close();
+screenDialog.addEventListener('close', () => {
+  const resume = !teaser.paused && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  teaser.controls = false;
+  aperture.append(teaser);
+  if (resume) teaser.play().catch(syncMotion);
+});
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) {
+  teaser.play().catch(syncMotion);
+}
+
+const seek=document.querySelector('#seek');
+const elapsed=document.querySelector('#elapsed');
+teaser.onloadedmetadata=()=>seek.max=teaser.duration;
+if(teaser.duration) seek.max=teaser.duration;
+teaser.ontimeupdate=()=>{
+  seek.value=teaser.currentTime;
+  elapsed.value='0:'+String(Math.floor(teaser.currentTime)).padStart(2,'0');
+};
+seek.oninput=()=>teaser.currentTime=Number(seek.value);
+
+const viewer=document.querySelector('#viewer');
+const panel=viewer.querySelector('.paper-image');
+const photo=panel.querySelector('img');
+const [minus,plus,closeFigure]=viewer.querySelectorAll('button');
+let factor=1;
+function zoom(value){
+  factor=Math.min(4,Math.max(1,value));
+  photo.style.width=(factor*100)+'%';
+  minus.disabled=factor===1;
+  plus.disabled=factor===4;
+}
+document.querySelectorAll('.reading figure a:has(img)').forEach(link=>{
+  link.onclick=e=>{
+    if(e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    photo.src=link.href;
+    photo.alt=link.querySelector('img').alt;
+    viewer.querySelector('strong').textContent=photo.alt;
+    viewer.showModal();
+    zoom(1);
+    panel.scrollTo(0,0);
+  };
+});
+minus.onclick=()=>zoom(factor-0.5);
+plus.onclick=()=>zoom(factor+0.5);
+closeFigure.onclick=()=>viewer.close();
+
+const comparison=document.querySelector('.comparison');
+const scales=comparison.querySelectorAll('[data-scale]');
+scales.forEach(button=>button.onclick=()=>{
+  const native=button.dataset.scale==='native';
+  comparison.dataset.mode=button.dataset.scale;
+  scales.forEach(option=>option.setAttribute('aria-pressed',String(button===option)));
+  comparison.querySelector('.scale-note').textContent=native
+    ? 'One image pixel is one CSS pixel. Browser zoom and screen density affect its physical size.'
+    : 'Each grid represents 32 × 32 image pixels at the same magnification.';
 });
