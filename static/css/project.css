@@ -1,14 +1,14 @@
 * { box-sizing: border-box; }
-/* Hypsoblennius invemar, adapted from fishualize */
+/* Hiroshige, adapted from MetBrewer */
 :root {
   scroll-padding: 24px;
-  --paper:#f7f7ef;
-  --ink:#21355D;
-  --accent:#30618C;
+  --paper:#f3f8fa;
+  --ink:#1e466e;
+  --accent:#376795;
   --plate:var(--ink);
   --chalk:#f7f4ea;
-  --highlight:#8cdce3;
-  --mark:#D65638;
+  --highlight:#ffd06f;
+  --mark:#e76254;
   --line:color-mix(in srgb,var(--ink) 22%,var(--paper));
   --muted:color-mix(in srgb,var(--ink) 80%,var(--paper));
 }
@@ -101,7 +101,7 @@ h1 { font:normal clamp(26px,2.45vw,35px)/1.17 Georgia,serif; letter-spacing:-.01
 .actions .primary:hover { color:white; background:var(--ink); }
 .primary svg { width:17px; }
 .instrument { display:grid; justify-items:center; }
-.scope { width:94%; max-width:480px; aspect-ratio:1; position:relative; border-radius:50%; border:1px solid #229BAE; }
+.scope { width:94%; max-width:480px; aspect-ratio:1; position:relative; border-radius:50%; border:1px solid #72bcd5; }
 .scope:before,.scope:after { content:""; position:absolute; border-radius:50%; pointer-events:none; }
 .scope:before { inset:1.6%; background:repeating-conic-gradient(#746e62 0deg .25deg,transparent .25deg 3deg); mask:radial-gradient(closest-side,transparent 97%,black 97%); }
 .scope:after { inset:-1%; background:repeating-conic-gradient(var(--mark) 0deg .5deg,transparent .5deg 90deg); mask:radial-gradient(closest-side,transparent 94%,black 94%); }
