@@ -1,58 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="title" content="DUST: An On-Orbit Star Tracker Benchmark for Resident Space Object Detection and Attitude Estimation">
-  <meta name="description" content="Project page for DUST, a public on-orbit star-tracker-class benchmark for RSO detection, tracking, and attitude estimation using CASSIOPE/FAI imagery.">
-  <meta name="keywords" content="DUST dataset, star tracker, resident space object detection, space situational awareness, attitude estimation, CASSIOPE, Fast Auroral Imager, benchmark">
-  <meta name="author" content="Vithurshan Suthakar, Perushan Kunalakantha, Regina S. K. Lee, Gunho Sohn">
-  <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  <meta name="theme-color" content="#1f4e79">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="DUST: An On-Orbit Star Tracker Benchmark for Resident Space Object Detection and Attitude Estimation" name="title"/>
+<meta content="Project page for DUST, a public on-orbit star-tracker-class benchmark for RSO detection, tracking, and attitude estimation using CASSIOPE/FAI imagery." name="description"/>
+<meta content="DUST dataset, star tracker, resident space object detection, space situational awareness, attitude estimation, CASSIOPE, Fast Auroral Imager, benchmark" name="keywords"/>
+<meta content="Vithurshan Suthakar, Perushan Kunalakantha, Regina S. K. Lee, Gunho Sohn" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="English" name="language"/>
+<meta content="#f7f7ef" name="theme-color"/>
+<meta content="article" property="og:type"/>
+<meta content="DUST Dataset" property="og:site_name"/>
+<meta content="DUST: An On-Orbit Star Tracker Benchmark for RSO Detection and Attitude Estimation" property="og:title"/>
+<meta content="A public on-orbit star-tracker-class benchmark with FAI/CASSIOPE imagery, RSO annotations, astrometrically calibrated stars, spacecraft metadata, and validation metrics." property="og:description"/>
+<meta content="static/images/teaser.png" property="og:image"/>
+<meta content="Annotated DUST observation sessions with RSO tracks over star trails" property="og:image:alt"/>
+<meta content="An On-Orbit Star Tracker Benchmark for Resident Space Object Detection and Attitude Estimation" name="citation_title"/>
+<meta content="Suthakar, Vithurshan" name="citation_author"/>
+<meta content="Kunalakantha, Perushan" name="citation_author"/>
+<meta content="Lee, Regina S. K." name="citation_author"/>
+<meta content="Sohn, Gunho" name="citation_author"/>
+<meta content="2026" name="citation_publication_date"/>
+<meta content="10.1038/s41597-026-07736-9" name="citation_doi"/>
+<title>DUST | On-Orbit Star Tracker Benchmark</title>
 
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="DUST Dataset">
-  <meta property="og:title" content="DUST: An On-Orbit Star Tracker Benchmark for RSO Detection and Attitude Estimation">
-  <meta property="og:description" content="A public on-orbit star-tracker-class benchmark with FAI/CASSIOPE imagery, RSO annotations, astrometrically calibrated stars, spacecraft metadata, and validation metrics.">
-  <meta property="og:image" content="static/images/teaser.png">
-  <meta property="og:image:alt" content="Annotated DUST observation sessions with RSO tracks over star trails">
 
-  <meta name="citation_title" content="An On-Orbit Star Tracker Benchmark for Resident Space Object Detection and Attitude Estimation">
-  <meta name="citation_author" content="Suthakar, Vithurshan">
-  <meta name="citation_author" content="Kunalakantha, Perushan">
-  <meta name="citation_author" content="Lee, Regina S. K.">
-  <meta name="citation_author" content="Sohn, Gunho">
-  <meta name="citation_publication_date" content="2026">
-  <meta name="citation_doi" content="10.1038/s41597-026-07736-9">
 
-  <title>DUST | On-Orbit Star Tracker Benchmark</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-  <link rel="stylesheet" href="static/css/dust-overrides.css">
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 
-  <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  </noscript>
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
-  <script defer src="static/js/index.js"></script>
 
-  <script type="application/ld+json">
+
+
+<noscript>
+
+
+
+
+</noscript>
+
+
+
+
+
+
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
@@ -71,265 +64,211 @@
     "keywords": ["resident space object detection", "star tracker", "space situational awareness", "attitude estimation", "CASSIOPE", "FAI"]
   }
   </script>
+<link rel="stylesheet" href="static/css/project.css">
+<script defer src="static/js/project.js"></script>
+<link rel="stylesheet" href="static/css/lab.css">
+<script defer src="static/js/samples.js"></script>
+<script defer src="static/js/lab.js"></script>
 </head>
-<body>
-  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
+<body id="top">
+<a class="skip" href="#main-content">Skip to paper</a>
+<main id="main-content">
+<div class="night">
+<nav aria-label="Project"><a href="#top" class="brand"><svg aria-hidden="true" viewBox="0 0 36 36"><circle cx="18" cy="18" r="12" fill="none" stroke="currentColor"/><ellipse cx="18" cy="18" rx="19" ry="5" transform="rotate(-36 18 18)" fill="none" stroke="currentColor"/><circle cx="29" cy="9" r="3" fill="currentColor"/></svg>DUST</a>
+<a href="#spot">Try it</a><a href="#results-carousel">Observations</a><a href="#tasks">Benchmark</a><a href="#citation">Cite</a></nav>
+<header>
+<div class="paper">
+<p class="venue">Scientific Data <span>2026</span></p>
+<div class="wordmark" aria-hidden="true">DUST</div>
+<h1>An On-Orbit Star Tracker Benchmark for Resident Space Object Detection and Attitude Estimation</h1>
+<div class="actions"><a class="primary" href="https://doi.org/10.5281/zenodo.20255672"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Dataset &amp; code</a><a href="static/pdf/dust-scientific-data-2026.pdf">Paper (PDF) ↗</a></div>
+</div>
+<div class="instrument">
+<div class="scope">
+<div class="aperture">
+  <video id="dust-demo" controls muted loop playsinline preload="metadata" width="1600" height="900"
+         poster="static/images/dust-preview.webp" aria-label="DUST tracking demonstration" aria-describedby="teaser-description">
+    <source src="static/video/dust-demo.mp4" type="video/mp4">
+    <a href="static/video/dust-demo.mp4">Open the DUST video</a>
+  </video>
 
-  <main id="main-content">
-    <section class="hero">
-      <div class="hero-body">
-        <div class="container is-max-desktop">
-          <div class="columns is-centered">
-            <div class="column has-text-centered">
-              <p class="section-kicker">DUST Dataset</p>
-              <h1 class="title is-1 publication-title">An On-Orbit Star Tracker Benchmark for Resident Space Object Detection and Attitude Estimation</h1>
-              <div class="is-size-5 publication-authors">
-                <span class="author-block">
-                  <span class="author-profile-dropdown">
-                    <button class="author-name-button" type="button" aria-haspopup="menu" aria-expanded="false">
-                      <strong>Vithurshan Suthakar</strong>
-                    </button>
-                    <span class="author-profile-menu" role="menu">
-                      <a href="https://vithurshansuthakar.github.io/" target="_blank" rel="noopener noreferrer" role="menuitem">Website</a>
-                      <a href="https://www.linkedin.com/in/vithurshansuthakar/" target="_blank" rel="noopener noreferrer" role="menuitem">LinkedIn</a>
-                      <a href="https://orcid.org/0009-0009-7444-2825" target="_blank" rel="noopener noreferrer" role="menuitem">ORCID</a>
-                      <a href="https://scholar.google.ca/citations?user=628lIjAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" role="menuitem">Google Scholar</a>
-                      <a href="mailto:vithurs@my.yorku.ca" target="_blank" rel="noopener noreferrer" role="menuitem">Email</a>
-                    </span>
-                  </span>
-                  <sup>1</sup>,
-                </span>
-                <span class="author-block">
-                  <span class="author-profile-dropdown">
-                    <button class="author-name-button" type="button" aria-haspopup="menu" aria-expanded="false">
-                      Perushan Kunalakantha
-                    </button>
-                    <span class="author-profile-menu" role="menu"
-                      <a href="https://www.linkedin.com/in/perushan/" target="_blank" rel="noopener noreferrer" role="menuitem">LinkedIn</a>
-                    </span>
-                  </span>
-                  <sup>1</sup>,
-                </span>
-                <span class="author-block">
-                  <span class="author-profile-dropdown">
-                    <button class="author-name-button" type="button" aria-haspopup="menu" aria-expanded="false">
-                      Regina S. K. Lee
-                    </button>
-                    <span class="author-profile-menu" role="menu">
-                      <a href="https://lassonde.yorku.ca/users/reginal" target="_blank" rel="noopener noreferrer" role="menuitem">Website</a>
-                      <a href="https://www.linkedin.com/in/regina-lee-089275108/" target="_blank" rel="noopener noreferrer" role="menuitem">LinkedIn</a>
-                      <a href="mailto:reginal@yorku.ca" target="_blank" rel="noopener noreferrer" role="menuitem">Email</a>
-                    </span>
-                  </span>
-                  <sup>1</sup>,
-                </span>
-                <span class="author-block">
-                  <span class="author-profile-dropdown">
-                    <button class="author-name-button" type="button" aria-haspopup="menu" aria-expanded="false">
-                      Gunho Sohn
-                    </button>
-                    <span class="author-profile-menu" role="menu">
-                      <a href="https://lassonde.yorku.ca/users/gunho-sohn" target="_blank" rel="noopener noreferrer" role="menuitem">Website</a>
-                      <a href="https://www.linkedin.com/in/gunho-sohn-4176846/" target="_blank" rel="noopener noreferrer" role="menuitem">LinkedIn</a>
-                      <a href="https://orcid.org/0000-0002-5127-8358" target="_blank" rel="noopener noreferrer" role="menuitem">ORCID</a>
-                      <a href="https://scholar.google.ca/citations?user=5TNrxxcAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" role="menuitem">Google Scholar</a>
-                      <a href="mailto:gsohn@yorku.ca" target="_blank" rel="noopener noreferrer" role="menuitem">Email</a>
-                    </span>
-                  </span>
-                  <sup>1</sup>
-                </span>
-              </div>
-              <div class="is-size-6 publication-authors">
-                <span class="author-block"><sup>1</sup>Department of Earth and Space Science, York University, Toronto, Canada</span>
-              </div>
-              <div class="publication-venue">Scientific Data, Article in Press, 2026</div>
-
-              <div class="column has-text-centered">
-                <div class="publication-links">
-                  <span class="link-block">
-                    <a href="https://doi.org/10.1038/s41597-026-07736-9" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded" style="background:#b31b1b;color:#fff;border-color:#b31b1b;">
-                      <span class="icon"><i class="fas fa-file-alt"></i></span>
-                      <span>Paper DOI</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="static/pdf/dust-scientific-data-2026.pdf" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded is-light">
-                      <span class="icon"><i class="fas fa-download"></i></span>
-                      <span>PDF</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="https://doi.org/10.5281/zenodo.20255672" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded" style="background:#ff9d00;color:#1a1a1a;border-color:#ff9d00;">
-                      <span class="icon"><i class="fas fa-database"></i></span>
-                      <span>Dataset</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="https://doi.org/10.5281/zenodo.20255672" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon"><i class="fas fa-code"></i></span>
-                      <span>Code (Zenodo)</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="#citation" class="external-link button is-normal is-rounded is-info">
-                      <span class="icon"><i class="fas fa-quote-right"></i></span>
-                      <span>Citation</span>
-                    </a>
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+</div>
+</div>
+<div class="transport"><button id="motion" aria-label="Play preview">▶</button>
+<input id="seek" type="range" aria-label="Video position in seconds" min="0" max="42" step="0.1" value="0"><output id="elapsed" for="seek">0:00</output>
+<button id="watch">Full video ↗</button></div>
+</div>
+</header>
+<div class="byline">
+<div><div class="authors"><details name="author"><summary>Vithurshan Suthakar</summary><div>
+<a href="https://vithurshansuthakar.github.io/" rel="noopener noreferrer" target="_blank">Website</a>
+<a href="https://www.linkedin.com/in/vithurshansuthakar/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a href="https://orcid.org/0009-0009-7444-2825" rel="noopener noreferrer" target="_blank">ORCID</a>
+<a href="https://scholar.google.ca/citations?user=628lIjAAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar</a>
+<a href="mailto:vithurs@my.yorku.ca" rel="noopener noreferrer" target="_blank">Email</a>
+</div></details>
+<details name="author"><summary>Perushan Kunalakantha</summary><div><a href="https://www.linkedin.com/in/perushan/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+</div></details>
+<details name="author"><summary>Regina S. K. Lee</summary><div>
+<a href="https://lassonde.yorku.ca/users/reginal" rel="noopener noreferrer" target="_blank">Website</a>
+<a href="https://www.linkedin.com/in/regina-lee-089275108/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a href="mailto:reginal@yorku.ca" rel="noopener noreferrer" target="_blank">Email</a>
+</div></details>
+<details name="author"><summary>Gunho Sohn</summary><div>
+<a href="https://lassonde.yorku.ca/users/gunho-sohn" rel="noopener noreferrer" target="_blank">Website</a>
+<a href="https://www.linkedin.com/in/gunho-sohn-4176846/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a href="https://orcid.org/0000-0002-5127-8358" rel="noopener noreferrer" target="_blank">ORCID</a>
+<a href="https://scholar.google.ca/citations?user=5TNrxxcAAAAJ&amp;hl=en&amp;oi=ao" rel="noopener noreferrer" target="_blank">Google Scholar</a>
+<a href="mailto:gsohn@yorku.ca" rel="noopener noreferrer" target="_blank">Email</a>
+</div></details>
+</div>
+<p class="affiliation">Department of Earth and Space Science, York University, Toronto, Canada</p>
+</div>
+<div class="references"><a href="https://doi.org/10.1038/s41597-026-07736-9">Journal article ↗</a><a href="#citation">BibTeX</a></div>
+</div></div>
+<dialog id="screen" aria-labelledby="film-title">
+<div class="bar"><strong id="film-title">Tracking objects from CASSIOPE</strong><button id="close-film">Close ×</button></div>
+<div id="player"></div>
+<p id="teaser-description">Yellow tracks follow objects across the star field. Each panel on the right shows one object in close-up.</p>
+</dialog>
+<div class="reading" id="dataset">
+<section id="abstract">
+<div class="margin"><small>01 / Dataset</small><h2>Abstract</h2></div>
+<div class="prose">
+<p>We used a camera aboard CASSIOPE to study two problems in the same images. The stars tell us where the spacecraft is pointing. Faint objects moving against those stars tell us what else is in orbit.</p>
+<p>DUST contains 1,378 near-infrared frames from the Fast Auroral Imager. Across 22 observation sessions, we verified 4,237 resident space object (RSO) annotations spanning 160 transits. The 26° field of view yielded 35,877 stellar detections. We include astrometric calibration, spacecraft position and attitude, and image-quality measurements for each session.</p>
+</div>
+</section></div>
+<section id="results-carousel" aria-label="DUST observation sessions">
+<div class="plate">
+<small>02 / Observation archive</small>
+<h2>Two views from orbit</h2>
+<p>Compare the arcs traced by the stars with the paths of orbiting objects. Choose any two sessions, then select an image to magnify it.</p>
+<div class="pair">
+<div class="view"><label><b>A</b><select aria-label="Left observation"></select></label><button class="tile" aria-label="Magnify observation A" aria-pressed="false"></button></div>
+<div class="view"><label><b>B</b><select aria-label="Right observation"></select></label><button class="tile" aria-label="Magnify observation B" aria-pressed="false"></button></div>
+</div>
+<div class="legend"><span>Star trails</span><span>RSO annotations</span><a href="static/images/annotations.png" target="_blank" rel="noopener">Original figure ↗</a></div>
+<div class="chooser"><div class="switch"><button aria-pressed="true">Change A</button><button aria-pressed="false">Change B</button></div><span>22 sessions</span></div>
+<div class="contact-sheet"></div>
+<noscript><img src="static/images/annotations.png" alt="All 22 annotated observations"></noscript>
+</div>
+</section>
+<section id="spot" aria-labelledby="spot-title">
+  <div class="experiment">
+    <div class="instructions">
+      <small>CASSIOPE / Fast Auroral Imager</small>
+      <h2 id="spot-title">Can you spot the moving object?</h2>
+      <p>Most bright points are stars. Watch five frames, then select a moving object in the last frame. The yellow boxes show the DUST annotations after you guess.</p>
+      <label for="scene">Observation</label>
+      <select id="scene"></select>
+      <div class="lab-buttons"><button id="blink">▶ Play 5 frames</button><button id="reveal">Show labels</button></div>
+      <p id="score" role="status"></p>
+      <div id="compare" hidden>
+        <label for="wipe">Slide to compare</label>
+        <input id="wipe" type="range" min="0" max="100" value="100">
+        <div class="ends"><span>Original</span><span>Annotated</span></div>
+        <div class="lab-buttons"><button id="retry">Try again</button><button id="next">Next observation →</button></div>
       </div>
-    </section>
-
-    <section class="hero teaser">
-      <div class="container is-max-desktop">
-        <div class="hero-body">
-          <figure class="image publication-banner">
-            <img src="static/images/teaser.png" alt="Annotated DUST observations showing star trails and RSO tracks" loading="eager">
-          </figure>
-          <h2 class="subtitle has-text-centered" style="margin-top:1.5rem;">
-            DUST provides real on-orbit, star-tracker-class imagery for benchmarking RSO detection, multi-object tracking, and attitude estimation under dense star fields, stray light, lens flare, motion jitter, and tiny-object conditions.
-          </h2>
-        </div>
+    </div>
+    <figure>
+      <div id="detector">
+        <img id="observation" alt="Near-infrared CASSIOPE observation">
+        <svg id="marks" viewBox="0 0 256 256" aria-hidden="true"></svg>
+        <div id="divider" hidden></div>
+        <button id="guess" aria-label="Mark an object. Use arrow keys to move the crosshair, then press Enter."><span id="cursor"></span></button>
       </div>
-    </section>
+      <figcaption><span id="stamp"></span><span id="counter"></span></figcaption>
+    </figure>
+  </div>
+  <p class="source-note"><a href="https://doi.org/10.5281/zenodo.20255672">DUST, Set 1</a>. Original 256 × 256 PNGs and YOLO boxes. Playback is slowed for inspection. A box identifies a resident space object, which may also be debris.</p>
+</section>
+<div class="reading">
+<section class="method"><div><small>03 / Method</small><h2>From pixels to tracks</h2>
+<p>We calibrated the Level-1 images using the positions of detected stars. We then traced objects across frames, either by hand or with semi-automated tools.</p><p>Open the diagram to follow the separate paths for stars and orbiting objects.</p></div>
+<figure><a href="static/images/pipeline.png" target="_blank" rel="noopener"><img alt="DUST data-generation pipeline" loading="lazy" src="static/images/pipeline.png"/></a><figcaption>Processing steps from raw observations to calibrated stars and annotated tracks.</figcaption></figure>
+</section>
+<section id="tasks"><small>04 / Benchmark</small>
+<h2>How small is a DUST detection?</h2>
+<p>In DUST, <strong>76.8% of annotated objects</strong> fit inside a 5 × 5 pixel box. The same box takes up just 2.4% of the area of a 32 × 32 pixel square.</p>
+<figure class="comparison" aria-labelledby="scale-title">
+  <div class="scale-head">
+    <strong id="scale-title">Object size in pixels</strong>
+    <div role="group" aria-label="Display scale">
+      <button type="button" data-scale="large" aria-pressed="true">Enlarged</button>
+      <button type="button" data-scale="native" aria-pressed="false">1:1 pixels</button>
+    </div>
+  </div>
+  <div class="scale-row">
+    <div class="scale-sample"><div class="field" aria-hidden="true"><i style="--side:5"></i></div>
+      <strong>DUST</strong><span>5 × 5 px</span><small>76.8% fit inside</small></div>
+    <div class="scale-sample"><div class="field" aria-hidden="true"><i style="--side:8"></i></div>
+      <strong>AI-TOD</strong><span>2–8 px</span><small>Very tiny</small></div>
+    <div class="scale-sample"><div class="field" aria-hidden="true"><i style="--side:16"></i></div>
+      <strong>AI-TOD</strong><span>8–16 px</span><small>Tiny</small></div>
+    <div class="scale-sample"><div class="field" aria-hidden="true"><i style="--side:32"></i></div>
+      <strong>MS COCO</strong><span>32 × 32 px</span><small>Small object cutoff</small></div>
+  </div>
+  <p class="scale-note" aria-live="polite">Each grid represents 32 × 32 image pixels at the same magnification.</p>
+</figure>
+<p class="scale-source">The yellow square shows the DUST size threshold. Blue squares illustrate the upper boundaries of the AI-TOD and MS COCO categories as square equivalents. They do not represent average object sizes. <a href="static/pdf/dust-scientific-data-2026.pdf#page=12">Paper, p. 12</a></p>
+<div class="perturb" id="one-pixel">
+  <div>
+    <h3>What does one pixel change?</h3>
+    <p>Start with a 5 × 5 pixel annotation. Move each edge by one pixel and watch how much of the image the box covers.</p>
+    <div class="lab-buttons" id="deltas" role="group" aria-label="Adjust every edge"><button data-delta="-1" aria-pressed="false">Shrink 1 px</button><button data-delta="0" aria-pressed="true">Original</button><button data-delta="1" aria-pressed="false">Expand 1 px</button></div>
+    <output id="area" aria-live="polite"></output>
+    <p class="scale-source">Illustration only. The <a href="static/pdf/dust-scientific-data-2026.pdf#page=12">paper’s perturbation test</a> reports measured changes across both annotation sets.</p>
+  </div>
+  <div class="grid-demo" aria-hidden="true"><div></div></div>
+</div>
+<details class="missions">
+  <summary>How does DUST compare with NEOSSat and RSONAR?</summary>
+  <p>Table 1 compares coverage and annotations. It gives no object-size measurements for NEOSSat or RSONAR.</p>
+  <div class="table" tabindex="0" role="region" aria-label="Space imagery comparison">
+    <table><thead><tr><th scope="col">Capability</th><th scope="col">DUST</th><th scope="col">NEOSSat</th><th scope="col">RSONAR</th></tr></thead>
+    <tbody>
+    <tr><th scope="row">On orbit</th><td>Yes</td><td>Yes</td><td>No</td></tr>
+    <tr><th scope="row">Wide field of view</th><td>Yes</td><td>No</td><td>Yes</td></tr>
+    <tr><th scope="row">Real imagery</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><th scope="row">RSO labels</th><td>Yes</td><td>No</td><td>Yes</td></tr>
+    <tr><th scope="row">Attitude support</th><td>Yes</td><td>No</td><td>Yes</td></tr>
+    <tr><th scope="row">Public dataset</th><td>Yes</td><td>No</td><td>No</td></tr>
+    </tbody></table>
+  </div>
+  <p class="scale-source">Applies to the specific datasets described in <a href="static/pdf/dust-scientific-data-2026.pdf#page=3">Table 1, p. 3</a>.</p>
+</details>
+<h3>Benchmark tasks</h3>
+<p>In a single frame, a small object can look like a star. Across frames, spacecraft motion can bend its apparent path. Stray light and lens flare make the faintest objects harder to follow.</p>
+<ul>
+<li>RSO detection in dense stellar fields</li>
+<li>Multi-object tracking across consecutive frames</li>
+<li>Star identification and attitude estimation</li>
+<li>Small-object and low-contrast detection studies</li>
+<li>Background robustness and domain-shift analysis</li>
+</ul>
+<h3>Technical validation</h3>
+<div class="table" tabindex="0" role="region" aria-label="Validation measurements"><table class="table is-bordered is-striped is-hoverable is-fullwidth">
+<thead><tr><th>Metric</th><th>Reported value</th><th>Interpretation</th></tr></thead>
+<tbody>
+<tr><td>Plate-solving success</td><td>84% overall; median 92%</td><td>Most sessions are reliably astrometrically calibrated.</td></tr>
+<tr><td>Astrometric residuals</td><td>68% within 240.5 arcsec (0.63 px); 95% within 485.4 arcsec (1.27 px)</td><td>Sub-pixel at 68% containment; ~1.3 px at the 95% level.</td></tr>
+<tr><td>Track completeness</td><td>98.4% average</td><td>RSO labels are temporally coherent across frames.</td></tr>
+<tr><td>Tiny-object regime</td><td>~76.8% of RSOs have width ≤5 px and height ≤5 px</td><td>The benchmark targets extreme small-object detection.</td></tr>
+<tr><td>Native feature separability</td><td>ROC-AUC 0.753</td><td>Single-frame static features provide only weak separation.</td></tr>
+</tbody>
+</table></div>
 
-    <section class="section hero is-light" id="abstract">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered has-text-centered">
-          <div class="column is-four-fifths">
-            <p class="section-kicker">Abstract</p>
-            <h2 class="title is-3">On-orbit benchmark for SSA and navigation</h2>
-            <div class="content has-text-justified">
-              <p>
-                Space situational awareness increasingly relies on optical observations to detect and track resident space objects and estimate spacecraft attitude. DUST addresses the shortage of public, real, on-orbit, wide-field star-tracker-class datasets by providing near-infrared imagery from the Fast Auroral Imager aboard CASSIOPE. The dataset includes astrometrically calibrated stars, manually verified RSO annotations, spacecraft ephemeris and attitude, and image-quality metrics. It supports algorithm development for RSO detection in dense star fields, multi-object tracking under orbital motion, and attitude estimation from star-tracker-class imagery.
-              </p>
-              <div class="callout">
-                <strong>Core idea:</strong> use a science imager with star-tracker-like characteristics as a dual-use benchmark for space-object detection and attitude-estimation research.
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="dataset">
-      <div class="container is-max-desktop">
-        <p class="section-kicker has-text-centered">Dataset</p>
-        <h2 class="title is-3 has-text-centered">Dataset Highlights</h2>
-        <div class="columns is-multiline">
-          <div class="column is-4-desktop is-6-tablet"><div class="box has-text-centered metric-card"><p class="title is-4">1,378</p><p class="subtitle is-6">Near-infrared image frames</p></div></div>
-          <div class="column is-4-desktop is-6-tablet"><div class="box has-text-centered metric-card"><p class="title is-4">4,237</p><p class="subtitle is-6">Verified RSO instances</p></div></div>
-          <div class="column is-4-desktop is-6-tablet"><div class="box has-text-centered metric-card"><p class="title is-4">160</p><p class="subtitle is-6">Distinct RSO transits</p></div></div>
-          <div class="column is-4-desktop is-6-tablet"><div class="box has-text-centered metric-card"><p class="title is-4">22</p><p class="subtitle is-6">Observation sessions</p></div></div>
-          <div class="column is-4-desktop is-6-tablet"><div class="box has-text-centered metric-card"><p class="title is-4">35,877</p><p class="subtitle is-6">Detected stellar instances</p></div></div>
-          <div class="column is-4-desktop is-6-tablet"><div class="box has-text-centered metric-card"><p class="title is-4">26° FOV</p><p class="subtitle is-6">FAI near-infrared wide-field imaging</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section is-light">
-      <div class="container is-max-desktop">
-        <p class="section-kicker has-text-centered">Pipeline</p>
-        <h2 class="title is-3 has-text-centered">Data Generation Pipeline</h2>
-        <div class="figure-card">
-          <figure class="image">
-            <img src="static/images/pipeline.png" alt="DUST data-generation pipeline" loading="lazy">
-          </figure>
-        </div>
-        <p class="has-text-centered" style="margin-top:1rem;color:#555;">
-          The workflow retrieves Level-1 FAI imagery and metadata, performs star detection and astrometric calibration, annotates RSOs through manual and semi-automated workflows, and extracts star/RSO patches for validation.
-        </p>
-      </div>
-    </section>
-
-    <section class="hero is-small">
-      <div class="hero-body">
-        <div class="container">
-          <p class="section-kicker has-text-centered">Visual Overview</p>
-          <h2 class="title is-3 has-text-centered">Figures and Validation Products</h2>
-          <div id="results-carousel" class="carousel results-carousel">
-            <div class="item">
-              <img src="static/images/coverage.png" alt="Geographic and celestial coverage of DUST" loading="lazy"/>
-              <h2 class="subtitle has-text-centered">Observation ground tracks and plate-solved stellar sky coverage across the 22 DUST sessions.</h2>
-            </div>
-            <div class="item">
-              <img src="static/images/annotations.png" alt="Annotated RSOs across DUST sessions" loading="lazy"/>
-              <h2 class="subtitle has-text-centered">Stacked observations show star trails in white and RSO annotations in yellow across diverse backgrounds and geometries.</h2>
-            </div>
-            <div class="item">
-              <img src="static/images/validation.png" alt="DUST technical validation plots" loading="lazy"/>
-              <h2 class="subtitle has-text-centered">Validation plots summarize spatial priors, astrometric residuals, bounding-box statistics, feature embeddings, and ROC curves.</h2>
-            </div>
-            <div class="item">
-              <img src="static/images/background.png" alt="DUST background stability and illumination artifacts" loading="lazy"/>
-              <h2 class="subtitle has-text-centered">Session-level background statistics and polar illumination maps characterize flare, stray light, and Milky Way contamination.</h2>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="tasks">
-      <div class="container is-max-desktop">
-        <p class="section-kicker has-text-centered">Benchmark</p>
-        <h2 class="title is-3 has-text-centered">Supported Tasks and Technical Validation</h2>
-        <div class="columns is-multiline" style="margin-bottom:2rem;">
-          <div class="column is-6">
-            <div class="box">
-              <h3 class="title is-5">Supported Tasks</h3>
-              <ul>
-                <li>RSO detection in dense stellar fields</li>
-                <li>Multi-object tracking across consecutive frames</li>
-                <li>Star identification and attitude estimation</li>
-                <li>Small-object and low-contrast detection studies</li>
-                <li>Background robustness and domain-shift analysis</li>
-              </ul>
-            </div>
-          </div>
-          <div class="column is-6">
-            <div class="box">
-              <h3 class="title is-5">Why It Is Challenging</h3>
-              <ul>
-                <li>RSOs are often only a few pixels wide.</li>
-                <li>Stars and RSOs appear nearly point-like in individual frames.</li>
-                <li>Motion is curved because of spacecraft attitude dynamics.</li>
-                <li>Frames include realistic flare, gradients, and stray-light artifacts.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <h3 class="title is-5">Validation Summary</h3>
-        <div class="table-container">
-          <table class="table is-bordered is-striped is-hoverable is-fullwidth">
-            <thead><tr><th>Metric</th><th>Reported value</th><th>Interpretation</th></tr></thead>
-            <tbody>
-              <tr><td>Plate-solving success</td><td>84% overall; median 92%</td><td>Most sessions are reliably astrometrically calibrated.</td></tr>
-              <tr><td>Astrometric residuals</td><td>68% within 240.5 arcsec (0.63 px); 95% within 485.4 arcsec (1.27 px)</td><td>Sub-pixel at 68% containment; ~1.3 px at the 95% level.</td></tr>
-              <tr><td>Track completeness</td><td>98.4% average</td><td>RSO labels are temporally coherent across frames.</td></tr>
-              <tr><td>Tiny-object regime</td><td>~76.8% of RSOs have width ≤5 px and height ≤5 px</td><td>The benchmark targets extreme small-object detection.</td></tr>
-              <tr><td>Native feature separability</td><td>ROC-AUC 0.753</td><td>Single-frame static features provide only weak separation.</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="section is-light" id="data-records">
-      <div class="container is-max-desktop">
-        <p class="section-kicker has-text-centered">Files</p>
-        <h2 class="title is-3 has-text-centered">Data Records</h2>
-        <div class="content">
-          <p>
-            The dataset is distributed in open formats including PNG, CSV, TXT, FITS, and HDF5-derived metadata products. Session folders include image frames, star correspondence files, WCS solutions, background statistics, YOLO labels, MOT tracking labels, and thresholded images.
-          </p>
-          <pre><code>DUST/
+<div class="figures">
+<figure><a href="static/images/coverage.png" target="_blank" rel="noopener"><img alt="Geographic and celestial coverage of DUST" loading="lazy" src="static/images/coverage.png"></a><figcaption>Ground tracks and stellar sky coverage</figcaption></figure>
+<figure><a href="static/images/validation.png" target="_blank" rel="noopener"><img alt="DUST technical validation plots" loading="lazy" src="static/images/validation.png"/></a><figcaption>Calibration residuals and detection statistics</figcaption></figure>
+<figure><a href="static/images/background.png" target="_blank" rel="noopener"><img alt="DUST background stability and illumination artifacts" loading="lazy" src="static/images/background.png"/></a><figcaption>Background variation and illumination artifacts</figcaption></figure>
+</div>
+</section>
+<section id="data-records"><small>05 / Files</small><h2>Data records</h2>
+<p>Each session includes PNG frames, star correspondences, WCS solutions, background statistics and thresholded images. Use the YOLO labels for individual frames or the MOT file for complete tracks.</p>
+<p><a href="https://doi.org/10.5281/zenodo.20255672">Dataset and code on Zenodo</a></p>
+<details><summary>Session folder structure</summary><pre><code>DUST/
 ├── SET_1/                         # manual annotation sessions
 │   └── YYYY_MM_DD/
 │       ├── Background/
@@ -342,21 +281,10 @@
 │       ├── Thresholded_Images/
 │       └── WCS/
 └── SET_2/                         # semi-automated annotation sessions
-    └── same structure as SET_1</code></pre>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="citation">
-      <div class="container is-max-desktop content">
-        <div class="bibtex-header">
-          <h2 class="title">BibTeX</h2>
-          <button class="copy-bibtex-btn" onclick="copyBibTeX('bibtex-code-paper')" title="Copy BibTeX to clipboard">
-            <i class="fas fa-copy"></i>
-            <span class="copy-text">Copy</span>
-          </button>
-        </div>
-        <pre id="bibtex-code-paper"><code>@article{suthakar2026dust,
+    └── same structure as SET_1</code></pre></details>
+</section>
+<section id="citation"><small>06 / References</small><h2>Cite DUST</h2>
+<div class="bar"><h3>Paper · BibTeX</h3><button hidden aria-live="polite" data-copy="bibtex-code-paper">Copy</button></div><pre id="bibtex-code-paper"><code>@article{suthakar2026dust,
   title   = {An On-Orbit Star Tracker Benchmark for Resident Space Object Detection and Attitude Estimation},
   author  = {Suthakar, Vithurshan and Kunalakantha, Perushan and Lee, Regina S. K. and Sohn, Gunho},
   journal = {Scientific Data},
@@ -364,15 +292,7 @@
   doi     = {10.1038/s41597-026-07736-9},
   url     = {https://doi.org/10.1038/s41597-026-07736-9}
 }</code></pre>
-
-        <div class="bibtex-header" style="margin-top:2rem;">
-          <h2 class="title">Dataset BibTeX</h2>
-          <button class="copy-bibtex-btn" onclick="copyBibTeX('bibtex-code-dataset')" title="Copy BibTeX to clipboard">
-            <i class="fas fa-copy"></i>
-            <span class="copy-text">Copy</span>
-          </button>
-        </div>
-        <pre id="bibtex-code-dataset"><code>@dataset{suthakar2026dust_data,
+<div class="bar"><h3>Dataset · BibTeX</h3><button hidden aria-live="polite" data-copy="bibtex-code-dataset">Copy</button></div><pre id="bibtex-code-dataset"><code>@dataset{suthakar2026dust_data,
   title     = {DUST: An On-Orbit Star-Tracker Benchmark for RSO Detection and Attitude Estimation},
   author    = {Suthakar, Vithurshan and Kunalakantha, Perushan and Lee, Regina S. K. and Sohn, Gunho},
   year      = {2026},
@@ -381,22 +301,9 @@
   doi       = {10.5281/zenodo.20255672},
   url       = {https://doi.org/10.5281/zenodo.20255672}
 }</code></pre>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="content">
-            <p>
-              This project page is adapted from the Nerfies academic project page template at https://nerfies.github.io/.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+</section></div></main>
+<dialog id="viewer" aria-label="Research figure">
+<div class="bar"><strong></strong><div><button aria-label="Zoom out">−</button><button aria-label="Zoom in">+</button><button>Close ×</button></div></div>
+<div class="paper-image"><img alt=""></div></dialog>
+<footer><a href="https://github.com/VithurshanSuthakar/DUST">Page source</a> <a href="https://nerfies.github.io/">Original template · Nerfies</a> <a href="#top">Back to top ↑</a></footer>
+</body></html>
