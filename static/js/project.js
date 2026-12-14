@@ -8,6 +8,8 @@ const names = sessions.map((date,i)=>{
 const views = [...document.querySelectorAll('.view')];
 const switches = [...document.querySelectorAll('.switch button')];
 const sheet = document.querySelector('.contact-sheet');
+const sides = ['Left', 'Right'];
+const panelLetter = i => String.fromCharCode(97+i);
 let target = 0;
 function crop(i){
   const image = new Image();
@@ -21,20 +23,22 @@ function activate(side){
   target=side;
   switches.forEach((button,j)=>button.setAttribute('aria-pressed',String(j===target)));
   views.forEach((view,j)=>view.classList.toggle('chosen',j===side));
+  document.getElementById('session-hint').textContent='Choose a thumbnail for the '+sides[side].toLowerCase()+' image.';
+  const indices=views.map(view=>view.querySelector('select').selectedIndex);
   [...sheet.children].forEach((button,i)=>{
-    const indices=views.map(view=>view.querySelector('select').selectedIndex);
-    const badge=indices.map((n,j)=>n===i?'AB'[j]:'').join('');
-    button.dataset.badge=badge;
+    const selected=sides.filter((_,j)=>indices[j]===i);
+    button.dataset.badge=selected.length===2?'Both':selected.join('');
     button.setAttribute('aria-pressed',String(indices[side]===i));
   });
 }
 function show(side,i){
   const view=views[side];
   view.querySelector('select').selectedIndex=i;
+  view.querySelector('b').textContent=sides[side]+' · Panel '+panelLetter(i);
   const tile=view.querySelector('.tile');
   tile.replaceChildren(crop(i));
   tile.setAttribute('aria-pressed','false');
-  tile.setAttribute('aria-label','Magnify observation '+'AB'[side]+', '+names[i]);
+  tile.setAttribute('aria-label','Magnify '+sides[side].toLowerCase()+' observation, panel '+panelLetter(i)+', '+names[i]);
   activate(side);
 }
 views.forEach((view,side)=>{
@@ -49,7 +53,6 @@ views.forEach((view,side)=>{
     tile.style.setProperty('--origin',(x-img.offsetLeft)+'px '+(y-img.offsetTop)+'px');
   }
   tile.onclick=e=>{
-    activate(side);
     if(e.detail) center(e); else { const img=tile.firstElementChild; tile.style.setProperty('--origin',(tile.clientWidth/2-img.offsetLeft)+'px '+(tile.clientHeight/2-img.offsetTop)+'px'); }
     tile.setAttribute('aria-pressed',String(tile.getAttribute('aria-pressed')!=='true'));
   };
@@ -57,8 +60,8 @@ views.forEach((view,side)=>{
 });
 names.forEach((name,i)=>{
   const button=document.createElement('button');
-  button.title=name;
-  button.setAttribute('aria-label',name);
+  button.title='Panel '+panelLetter(i)+' · '+name;
+  button.setAttribute('aria-label',button.title);
   button.append(crop(i));
   button.onclick=()=>show(target,i);
   sheet.append(button);

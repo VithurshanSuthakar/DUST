@@ -182,7 +182,7 @@ small { display:block; font:600 12px/1.5 Consolas,monospace; text-transform:uppe
 .legend span:before { content:""; display:inline-block; width:16px; border-top:2px solid white; vertical-align:middle; margin-right:7px; }
 .legend span+span:before { width:8px; height:8px; border:2px solid #ffda55; }
 .legend a { color:inherit; margin-left:auto; }
-.chooser { justify-content:space-between; margin:28px 0 14px; color:#d3cfc4; font:14px Consolas,monospace; }
+.chooser { flex-wrap:wrap; justify-content:space-between; margin:28px 0 14px; color:#d3cfc4; font:14px Consolas,monospace; }
 .switch button { background:none; color:white; border:1px solid #949286; }
 .switch button[aria-pressed=true] { color:#111; background:var(--highlight); border-color:var(--highlight); }
 .contact-sheet { display:grid; grid-template-columns:repeat(11,1fr); gap:8px; }
@@ -203,13 +203,15 @@ small { display:block; font:600 12px/1.5 Consolas,monospace; text-transform:uppe
   #abstract,.method { display:block; }
   .prose p:first-child { font-size:20px; margin-top:18px; }
   .method figure { margin-top:22px; }
-  .contact-sheet { grid-template-columns:repeat(6,1fr); gap:6px; }
+  .contact-sheet { grid-template-columns:repeat(5,1fr); gap:6px; }
   .pair { gap:10px; }
   .view label { display:block; font-size:12px; }
   .view select { width:100%; display:block; padding:8px 0; font-size:12px; }
   .legend { font-size:13px; gap:10px; }
   .legend a { margin:0; }
   .switch { gap:5px; }
+  .chooser { font:14px "Segoe UI",sans-serif; }
+  .contact-sheet button:not([data-badge=""]):after { font-size:11px; padding:1px 3px; }
   .switch button { padding:6px 8px; font-size:13px; }
   .transport { gap:7px; }
   .plate h2 { font-size:29px!important; }
