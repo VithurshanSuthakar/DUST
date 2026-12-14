@@ -142,14 +142,16 @@
 <section id="results-carousel" aria-label="DUST observation sessions">
 <div class="plate">
 <small>02 / Observation archive</small>
-<h2>Two views from orbit</h2>
-<p>Compare the arcs traced by the stars with the paths of orbiting objects. Choose any two sessions, then select an image to magnify it.</p>
+<h2>Compare observation sessions</h2>
+<p>Each image combines multiple frames. White arcs trace stars. Yellow boxes mark successive positions of orbiting objects. Select an image to zoom in or out.</p>
 <div class="pair">
-<div class="view"><label><b>A</b><select aria-label="Left observation"></select></label><button class="tile" aria-label="Magnify observation A" aria-pressed="false"></button></div>
-<div class="view"><label><b>B</b><select aria-label="Right observation"></select></label><button class="tile" aria-label="Magnify observation B" aria-pressed="false"></button></div>
+<div class="view"><label><b>Left</b><select aria-label="Left observation"></select></label><button class="tile" aria-label="Magnify left observation" aria-pressed="false"></button></div>
+<div class="view"><label><b>Right</b><select aria-label="Right observation"></select></label><button class="tile" aria-label="Magnify right observation" aria-pressed="false"></button></div>
 </div>
-<div class="legend"><span>Star trails</span><span>RSO annotations</span><a href="static/images/annotations.png" target="_blank" rel="noopener">Original figure ↗</a></div>
-<div class="chooser"><div class="switch"><button aria-pressed="true">Change A</button><button aria-pressed="false">Change B</button></div><span>22 sessions</span></div>
+<div class="legend"><span>Star trails</span><span>Object positions</span><a href="static/images/annotations.png" target="_blank" rel="noopener">Original figure ↗</a></div>
+<div class="chooser"><div class="switch" role="group" aria-label="Choose which image to replace">
+<span>Replace</span><button aria-pressed="true">Left</button><button aria-pressed="false">Right</button>
+</div><span id="session-hint" aria-live="polite"></span></div>
 <div class="contact-sheet"></div>
 <noscript><img src="static/images/annotations.png" alt="All 22 annotated observations"></noscript>
 </div>
