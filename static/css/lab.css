@@ -16,8 +16,9 @@
 #spot #score { font:16px/1.5 "Segoe UI",sans-serif; color:#f8caae; min-height:3em; margin:14px 0; }
 .ends,.experiment figcaption { justify-content:space-between; font-family:Consolas,monospace; }
 #detector { position:relative; aspect-ratio:1; background:black; overflow:hidden; }
-#detector img { image-rendering:pixelated; }
-#detector svg,#guess { position:absolute; inset:0; width:100%; height:100%; }
+/* Keep the frame, annotations and hit area at the same scale above the figure height cap. */
+#detector img { max-height:none; image-rendering:pixelated; }
+#detector img,#detector svg,#guess { position:absolute; inset:0; width:100%; height:100%; }
 #guess { background:none; border:none; padding:0; cursor:crosshair; }
 #guess:disabled { pointer-events:none; }
 #cursor { display:none; position:absolute; width:14px; height:14px; border:1px solid cyan; transform:translate(-50%,-50%); }
