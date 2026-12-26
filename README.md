@@ -31,10 +31,10 @@ The full dataset is publicly available on Zenodo under a CC-BY 4.0 license:
 
 **[https://doi.org/10.5281/zenodo.20255672](https://doi.org/10.5281/zenodo.20255672)**
 
-Data are organized by annotation set (`SET_1` = manual, `SET_2` = semi-automated) and by observation date, in open formats (PNG, CSV, TXT, FITS, HDF5):
+Data are organized by annotation set (`SET 1` = manual, `SET 2` = semi-automated) and by observation date, in open formats (PNG, CSV, TXT, FITS, HDF5):
 
 DUST/
-├── SET_1/                         # manual annotation sessions
+├── SET 1/                         # manual annotation sessions
 │   └── YYYY_MM_DD/
 │       ├── Background/            # per-frame background statistics
 │       ├── Corr/                  # Astrometry.net star correspondence files
@@ -45,8 +45,8 @@ DUST/
 │       │   └── YOLO/                   # per-frame YOLO label files
 │       ├── Thresholded_Images/    # binary source masks
 │       └── WCS/                   # per-frame astrometric (World Coordinate System) solutions
-└── SET_2/                         # semi-automated annotation sessions
-└── same structure as SET_1
+└── SET 2/                         # semi-automated annotation sessions
+└── same structure as SET 1
 
 ## 🔧 Code
 
